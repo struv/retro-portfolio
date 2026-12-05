@@ -17,13 +17,7 @@ const pageConfig = {
     'projects/melody.html': {
         disableMP3Player: true  // Disable on melody page since it has its own audio
     },
-    'projects/exp.html': {
-        disableMP3Player: false
-    },
     'projects/pathfinding.html': {
-        disableMP3Player: false
-    },
-    'projects/todo.html': {
         disableMP3Player: false
     }
 };

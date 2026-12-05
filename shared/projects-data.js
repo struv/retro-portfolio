@@ -28,17 +28,24 @@
             title: 'Modulo',
             category: 'professional',
             org: 'Kids & Teens Medical Group',
-            date: '2024–2026',
-            tagline: 'Patient intake and communications app that replaced NexHealth across 24 clinic locations.',
+            date: 'January–October 2026',
+            tagline: 'Self-service patient intake and messaging, built and launched to replace NexHealth.',
             tech: ['TypeScript', 'React', 'Express', 'PostgreSQL', 'Drizzle ORM', 'Vercel'],
             cover: 'img/projects/modulo/dashboard.jpg',
             description: [
-                'Built and launched a patient intake and communications application to replace NexHealth. I defined initial requirements around clinic workflows, supported rollout through live demonstrations, and coordinated maintenance with another developer. Staff used it for form packets by visit type, mobile form fill with e-signatures, SMS/email delivery, a messaging inbox, and English/Spanish kiosk check-in.',
-                'September 2026: 115 active staff accounts, 3,847 completed form packets, and 24,039 outbound SMS transmissions. Forms were started or packets completed at 24 clinic locations.'
+                "Built and launched Modulo as the sole developer of the initial application, including its entire custom PDF form editor, databases, storage setup, and API interfaces. It began as a one-clinic pilot in January 2026 and went into production in February 2026.",
+                "In our NexHealth workflow, adding and mapping a form meant scheduling a vendor representative for a call lasting roughly an hour. Delays sometimes meant staff continued using paper forms. I built a self-service PDF editor so staff could map checkboxes and other inputs to structured fields themselves, bringing form setup into the clinic team's control.",
+                "Patients also complained about repeatedly entering names, dates of birth, and other information across approximately six forms. I added appropriate autofill for names, dates of birth, the current date, and similar fields so those values could be reused across mapped fields in the packet.",
+                "The application combined those workflows with mobile e-signatures, form packets by visit type, SMS/email outreach, a two-way messaging inbox, and English/Spanish kiosk check-in. I trained regional managers and senior staff through live demonstrations and supported staff after launch.",
+                "Comparing Q2-Q3 2026 with Q2-Q3 2025, app-tracked form-entry time fell 30%, and patient satisfaction improved on the standardized surveys the practice already used. EMR, transfer, and forms-app records showed relative retention increases of 22% for first-time patients and 9% for returning patients.",
+                "Replacing NexHealth generated over $10,000 in net monthly savings after Modulo's operating costs. In September 2026, Modulo supported 24 Kids & Teens clinic locations and 115 active staff accounts, with 3,847 completed form packets and 24,039 provider-accepted outbound SMS messages.",
+                "From March to May 2026, I adapted Modulo for a second pediatric practice: migrating records to organization ownership and scoping queries, SMS sender lines, settings, and scheduled jobs by organization.",
+                "Other developers joined after the initial build for maintenance, bugs, and additional functionality. I supervised the three-person maintenance team through one direct report who helped coordinate the other two. Later teammate work included PDF-download selection and tenant-boundary fixes; initial ownership does not imply I implemented every later change.",
+                "I used Claude Code and Codex extensively during implementation while owning requirements, delivery, releases, training, and support. The form-setup story describes our workflow at the time."
             ],
-            note: 'September 1–30, 2026',
+            note: 'Usage figures: September 1–30, 2026, Kids & Teens scope. SMS counts reflect provider acceptance, not confirmed recipient delivery.',
             screenshots: [
-                { src: 'img/projects/modulo/field-mapper.jpg', caption: 'Field mapper: place fields on any clinic PDF and auto-fill them from patient demographics' },
+                { src: 'img/projects/modulo/field-mapper.jpg', caption: 'Self-service PDF editor: map checkboxes and other inputs to structured fields, with appropriate patient autofill' },
                 { src: 'img/projects/modulo/dashboard.jpg', caption: "Daily appointments across clinics with each family's form progress" },
                 { src: 'img/projects/modulo/messages.jpg', caption: 'Two-way SMS inbox: form links go out, families reply, staff answer' },
                 { src: 'img/projects/modulo/kiosk-tablet.jpg', caption: "Check-in kiosk: a tablet at each clinic's front desk lets families find their appointment in English or Spanish" },
@@ -51,7 +58,7 @@
             title: 'Vaccine Inventory',
             category: 'professional',
             org: 'Kids & Teens Medical Group',
-            date: '2024–2026',
+            date: 'March–October 2026',
             tagline: "Clinic stock-entry app backed by the reconciliation team's existing Excel workbook.",
             tech: ['TypeScript', 'Excel / SharePoint', 'Vercel'],
             cover: 'img/projects/vaccine-inventory/desktop.jpg',
@@ -91,7 +98,7 @@
             title: 'Transfer Reporting Dashboard',
             category: 'professional',
             org: 'Kids & Teens Medical Group',
-            date: '2024–2026',
+            date: 'Employment: 2024–2026',
             tagline: 'Interactive view of Excel transfer reports for weekly reporting used in CEO presentations.',
             tech: ['Python', 'Excel', 'JavaScript'],
             cover: 'img/projects/transfer-dashboard/overview.jpg',
@@ -108,7 +115,7 @@
             title: 'Scheduling Capacity Dashboard',
             category: 'professional',
             org: 'Kids & Teens Medical Group',
-            date: '2024–2026',
+            date: 'Employment: 2024–2026',
             tagline: 'Shows scheduling staff which locations need more appointments, by capacity and specialty.',
             tech: ['Next.js', 'TypeScript', 'CSV data'],
             cover: 'img/projects/scheduling-dashboard/grid.jpg',
@@ -123,6 +130,15 @@
             screenshotNote: 'Screens shown with mock data. No patient information.'
         },
         {
+            id: 'stillwater',
+            title: 'Stillwater',
+            category: 'personal',
+            tagline: 'A dual n-back fishing game: match positions and spoken letters, then earn a catch with each completed round.',
+            cover: 'img/projects/covers/stillwater.jpg',
+            focus: [0.5, 0.5],
+            href: 'https://dnbfishing.vercel.app'
+        },
+        {
             id: 'meta-scan',
             title: 'Meta-Scan',
             category: 'academic',
@@ -131,8 +147,8 @@
             tagline: 'Flask app that OCRs scanned UB-04 claim forms into CSV.',
             tech: ['Python', 'Flask', 'Tesseract', 'OpenCV', 'pytest'],
             description: [
-                'Led a four-person college team building a Flask app that extracts fields from scanned UB-04 claim forms into CSV, using Tesseract OCR with OpenCV preprocessing. Teammates built the OCR pipeline: form recognition, CSV sectioning, the Flask app, and the OpenCV crop step.',
-                'My work: patient and admit/discharge field validation, the pytest validation tests, the tutorial/help pages, and the README.'
+                'Led a four-person college team building a Flask app that extracts scanned UB-04 claim-form fields into CSV. I distributed implementation work, ran validation tests, and handled documentation. Teammates built the Tesseract OCR pipeline, form recognition and CSV sectioning, Flask app, and OpenCV crop step.',
+                'My implementation contributions were patient and admit/discharge field validation and its pytest tests. I also contributed scrum test plans, tutorial/help pages, and README installation and usage documentation. The class project finished in August 2024.'
             ],
             links: [
                 { label: 'View team repository', href: 'https://github.com/CS-179K/Meta-Scan' }
@@ -154,6 +170,25 @@
             ]
         },
         {
+            id: 'ascii-vis',
+            title: 'Visual — ASCII Art',
+            category: 'personal',
+            tagline: 'Explore animated ASCII scenes, from fractal organisms and underwater worlds to neon cities.',
+            cover: 'img/projects/covers/ascii-vis.jpg',
+            focus: [0.5, 0.5],
+            href: 'https://ascii-vis.vercel.app'
+        },
+        {
+            id: 'jukebox',
+            title: 'CD Jukebox',
+            category: 'personal',
+            tagline: 'Browse eleven tracks by genre, insert a floating CD, and listen to music from my collection.',
+            tech: ['Three.js', 'GLSL', 'JavaScript', 'HTML Audio'],
+            cover: 'img/projects/covers/jukebox.jpg',
+            focus: [0.5, 0.5],
+            href: 'projects/jukebox.html'
+        },
+        {
             id: 'life',
             title: 'Psychedelic Game of Life',
             category: 'personal',
@@ -163,16 +198,6 @@
             href: 'projects/life.html'
         },
         {
-            id: 'jukebox',
-            title: 'CD Jukebox',
-            category: 'personal',
-            tagline: 'Browse eleven tracks by genre, insert a floating CD, and listen to music from my collection.',
-            tech: ['Three.js', 'GLSL', 'JavaScript', 'HTML Audio'],
-            cover: 'projects/jukebox/assets/covers/wave-mobbin.webp',
-            focus: [0.5, 0.5],
-            href: 'projects/jukebox.html'
-        },
-        {
             id: 'melody',
             title: 'Melody Maker',
             category: 'personal',
@@ -180,24 +205,6 @@
             tech: ['React', 'Tone.js', 'Canvas'],
             cover: 'img/projects/covers/melody.jpg',
             href: 'projects/melody.html'
-        },
-        {
-            id: 'todo',
-            title: 'Task Manager',
-            category: 'personal',
-            tagline: "A browser-only task list with priorities, filtering, and search. Tasks are saved in this browser's local storage.",
-            tech: ['JavaScript', 'Local storage'],
-            cover: 'img/projects/covers/todo.jpg',
-            href: 'projects/todo.html'
-        },
-        {
-            id: 'exp',
-            title: 'Study Tracker',
-            category: 'personal',
-            tagline: "Track study tasks with XP and achievements. Progress is saved in this browser's local storage.",
-            tech: ['React', 'Local storage'],
-            cover: 'img/projects/covers/exp.jpg',
-            href: 'projects/exp.html'
         },
         {
             id: 'sorting',

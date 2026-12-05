@@ -364,5 +364,15 @@
         if (project && project.screenshots && project.screenshots.length) preload(project.screenshots[0].src);
     }
 
+    document.addEventListener('click', (event) => {
+        const link = event.target.closest('a[data-gallery-project]');
+        if (!link || event.defaultPrevented || event.button !== 0 ||
+            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const project = window.ProjectsData?.byId(link.dataset.galleryProject);
+        if (!project) return;
+        event.preventDefault();
+        open(project, link);
+    });
+
     window.ProjectGallery = { open: openById, preload: preloadById, close };
 })();

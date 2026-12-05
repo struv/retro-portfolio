@@ -243,7 +243,7 @@ existing grid and particle background show behind the cards.
 | Scheduling Capacity Dashboard | 3 screenshots | `grid.jpg` at full size (done) |
 | Meta-Scan (academic) | none | generated retro title card until a real image exists |
 | Live Chatroom (academic) | none | generated retro title card until a real image exists |
-| Game of Life, Melody Maker, Task Manager, Study Tracker, Sorting Visualizer, Pathfinding Visualizer | none | captured from the local demo pages into `img/projects/covers/` (done) |
+| Game of Life, Melody Maker, Sorting Visualizer, Pathfinding Visualizer | none | captured from the local demo pages into `img/projects/covers/` (done) |
 
 Cover-fit UVs in the plane shader handle any remaining aspect mismatch.
 

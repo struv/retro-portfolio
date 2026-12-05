@@ -284,6 +284,9 @@
 }
 
 .works-label {
+    box-sizing: border-box;
+    white-space: normal;
+    overflow-wrap: anywhere;
     position: absolute;
     top: 0;
     left: 0;

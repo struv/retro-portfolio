@@ -29,7 +29,7 @@
     const RADIUS = 6;          // card corner radius
     const BORDER = 2;          // card border width
     const LABEL_GAP = 12;      // card bottom to label top
-    const LABEL_HEIGHT = 72;   // reserved under the cards for labels
+    const LABEL_HEIGHT = 112;   // reserved under the cards for labels
     const MIN_WIDTH = 768;     // narrower viewports keep the DOM strip
     const DPR_CAP = 1.5;
 
@@ -781,6 +781,7 @@
                 item.mesh.renderOrder = item.hover > 0 ? 1 : 0;
 
                 const left = this.width / 2 + item.x - this.cardW / 2;
+                item.label.style.width = `${this.cardW}px`;
                 item.label.style.transform = `translate3d(${left}px, ${this.cardBottomCss + LABEL_GAP}px, 0)`;
             });
             return animating;

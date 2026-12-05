@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>William Struve | Software Developer &amp; Electronic Music Producer</title>
-    <meta name="description" content="William Struve is a software developer and electronic music producer. Explore his software projects and listen to unreleased tracks he produced in an interactive CD player.">
+    <meta name="description" content="William Struve builds and launches software for clinic operations. Explore Modulo, vaccine inventory, and reporting projects with a soundtrack of his electronic music.">
     <link rel="canonical" href="https://www.wstruve.com/">
     <meta property="og:title" content="William Struve | Software Developer &amp; Electronic Music Producer">
-    <meta property="og:description" content="Software developer and electronic music producer. Producing and releasing music since 2013. Every CD in the player is an unreleased track produced by William Struve.">
+    <meta property="og:description" content="Software for clinic operations, from workflow to launch. Explore William Struve's engineering projects and unreleased electronic music.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.wstruve.com/">
     <link rel="preload" href="shared/fonts/vt323-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="shared/fonts/press-start-2p-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="modulepreload" href="projects/jukebox/app.js?v=live-order-20261030">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="shared/projects.css">
+    <link rel="stylesheet" href="shared/projects.css?v=psr-20261102">
     <style>
         /* Page-specific styles */
         #bg {
@@ -252,7 +252,7 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="shared/home-jukebox.css?v=footer-nav-1">
+    <link rel="stylesheet" href="shared/home-jukebox.css?v=intro-20261116">
     <link rel="stylesheet" href="projects/jukebox/compact-player.css?v=genres-20261030">
 </head>
 <body class="portfolio-page home-jukebox" data-jukebox-home data-jukebox-portfolio data-phase="browsing">
@@ -283,8 +283,8 @@
 
         <div class="welcome-inner">
           <div class="welcome-copy">
-            <h2 id="welcome-heading">A little music for your wandering.</h2>
-            <p>Some of my unreleased tracks<br> Choose a soundtrack. Make yourself at home.</p>
+            <h2 id="welcome-heading">I take software from idea to production.</h2>
+            <p>I’m a software engineer who builds, ships, and supports applications used by thousands of people. I also make electronic music and explore sound design on the side. Pick a track below while you browse my work.</p>
             <span class="welcome-signature">— William Struve</span>
           </div>
           <div class="listening-room" aria-label="Interactive CD jukebox">
@@ -369,7 +369,7 @@
         <div class="container main-content portfolio-copy">
         <section class="section" aria-labelledby="intro-heading">
             <h2 id="intro-heading">Software Developer</h2>
-            <p>I build and launch applications that help people get their work done. My experience includes patient intake, vaccine inventory, and reporting tools, from understanding the workflow to supporting staff after launch.</p>
+            <p>Built and launched applications for patient intake, vaccine inventory, and reporting. I turn clinic workflow problems into working software, then train staff and support the rollout. Modulo replaced NexHealth, generating over $10,000 in net monthly savings after its operating costs.</p>
             <p><a href="#projects">Explore my projects</a> or get in touch:</p>
             <p class="contact-links">
                 <a href="mailto:will@wstruve.com">Email</a>
@@ -381,12 +381,14 @@
 
 
         <section class="section" aria-labelledby="about-heading">
-            <h2 id="about-heading">About</h2>
-            <p>At Kids &amp; Teens Medical Group, I delivered software alongside medical administration and Excel reporting. Working with clinic staff and operations teams helped me understand where a new application would help and where an existing process needed to stay.</p>
-            <p>I defined requirements, launched tools, demonstrated workflows to regional managers and senior staff, and handled support requests. I used AI coding tools extensively for implementation, while owning delivery and coordinating changes with another developer.</p>
-            <p>I earned a B.S. in Computer Science from the University of California, Riverside in August 2024. Outside work, I produce electronic music and experiment with browser-based tools and visualizations.</p>
-            <p>I’m also an electronic music producer. I’ve been producing and releasing music since 2013, and I founded the Music Production Club at my high school. Making music remains one of my biggest passions.</p>
-            <p>I’ve released music under several names and projects over the years. Some of that earlier work lives on <a href="https://www.youtube.com/@DJDextek">DJ Dextek’s YouTube channel</a> and <a href="https://soundcloud.com/struv/sets/lost-in-the-hills">SoundCloud as struv</a>. These days, I keep most of what I make private.</p>
+            <h2 id="about-heading">About Me</h2>
+            <p>I’m a full-stack developer. At <a href="https://www.ktdoctor.com/network">Kids &amp; Teens Medical Group</a>, Southern California’s largest independent pediatric network, I built the software patients used to check in, medical assistants used to count vaccines, and schedulers used to find open appointments. I worked directly with the people doing those jobs, from figuring out what they needed to training them and supporting the tools after launch.</p>
+            <p>For <a href="img/projects/vaccine-inventory/desktop.jpg" data-gallery-project="vaccine-inventory" aria-haspopup="dialog">vaccine inventory</a>, I built a mobile app that wrote stock counts straight into the Excel workbook the reconciliation team already used. Medical assistants could duplicate an entry when they had several cases of the same vaccine. Staff at <strong>21 clinics</strong> recorded inventory in September 2026. I also built a <a href="img/projects/scheduling-dashboard/grid.jpg" data-gallery-project="scheduling-dashboard" aria-haspopup="dialog">scheduling dashboard</a> that showed open capacity by clinic and specialty, and a <a href="img/projects/transfer-dashboard/overview.jpg" data-gallery-project="transfer-dashboard" aria-haspopup="dialog">Python pipeline and dashboard</a> my manager used to prepare weekly transfer reports for the CEO.</p>
+            <p>My largest project was <strong><a href="img/projects/modulo/dashboard.jpg" data-gallery-project="modulo" aria-haspopup="dialog">Modulo</a></strong>, a patient intake and messaging platform I built and launched as its sole initial developer. It replaced NexHealth across <strong>24 clinics</strong> and saved the group <strong>over $10,000 a month</strong>. Staff could map a new PDF form themselves instead of booking an hour with the vendor. Patients could reuse answers across forms and sign on their phones. In Q2–Q3 2026, patients spent <strong>30% less time</strong> filling out forms than in the same months of 2025, and satisfaction scores on standardized surveys rose.</p>
+            <p>In September 2026, Modulo had 115 active staff accounts, patients completed 3,847 form packets, and the platform sent 24,039 outbound texts. When a scheduling error stopped reminders, I fixed it and added a test that runs before every build. Reminders went from zero sent September 1–21 to all 707 sent September 24–30. I adapted the React, TypeScript, Node.js, and PostgreSQL application for a second pediatric group so each group had its own records, messaging lines, and scheduled jobs. After launch, I supervised a three-person maintenance team through one direct report.</p>
+            <p>I also built a tool that generated electronic medical record templates from physicians’ own examples and ran a pilot where providers tested different AI scribes. For Serendib Healthways, I turned a provider spreadsheet into a <a href="img/projects/sp-router/map.jpg" data-gallery-project="sp-router" aria-haspopup="dialog">searchable map</a> so the team could find providers across Los Angeles by specialty, location, and contract type.</p>
+            <p>I earned my B.S. in Computer Science at UC Riverside in August 2024. I led a four-person team building <a href="https://github.com/CS-179K/Meta-Scan">Meta-Scan</a>, which extracted billing data from scanned claim forms, and wrote the rooms and messaging back end for a <a href="https://github.com/struv/cs110-final">browser-based chatroom</a>. My personal projects include <a href="https://dnbfishing.vercel.app">Stillwater</a>, a fishing game built around a memory exercise, and the <a href="projects/jukebox.html">interactive CD jukebox</a> on this site.</p>
+            <p>I’ve produced electronic music since 2013 and founded my high school’s Music Production Club. I keep most new tracks private, but you can hear earlier releases on <a href="https://www.youtube.com/@DJDextek">YouTube as DJ Dextek</a> and <a href="https://soundcloud.com/struv/sets/lost-in-the-hills">SoundCloud as struv</a>.</p>
         </section>
 
         <section class="section" aria-labelledby="experience-heading">
@@ -397,12 +399,12 @@
                     <span>November 2024–November 2026</span>
                 </div>
                 <ul class="retro-list">
-                    <li>Built and launched Modulo for patient forms, signatures, and SMS/email outreach, taking it from a one-clinic pilot to a production application that replaced NexHealth.</li>
-                    <li>Defined requirements by studying clinic workflows, trained regional managers and senior staff, and maintained a shared channel for user questions and bug reports.</li>
-                    <li>Coordinated Modulo maintenance with another developer: delegated requests, provided guidance on the application setup, and handled escalations using coding tools.</li>
+                    <li>Built and launched Modulo as the sole developer of the initial application, including its entire custom PDF form editor. Took a one-clinic pilot in January 2026 to production in February, replacing NexHealth and generating over $10,000 in net monthly savings after Modulo's operating costs.</li>
+                    <li>Replaced our scheduled vendor-assisted form-mapping calls with a self-service PDF editor, and added appropriate autofill after patients reported repeating information across approximately six forms. Trained regional managers and senior staff through live demonstrations.</li>
+                    <li>After the initial build, supervised a three-person maintenance team through one direct report who helped coordinate the other two; delegated fixes and enhancements, provided application and database guidance, and handled escalations.</li>
                     <li>Built and maintained an Excel-backed vaccine inventory app, preserving the reconciliation team's workbook workflow. Tested entries with the team lead and added row duplication and location onboarding.</li>
                     <li>Delivered transfer-reporting and scheduling-capacity dashboards for management and scheduling staff. Prepared weekly reports; full reporting automation remained unfinished.</li>
-                    <li>Rolled out an AI medical scribe in physician trials; it was pulled after the trials showed it was less efficient than expected. Built and rolled out an AI EMR template generator based on physician-written templates; it was pulled when leadership moved me to other priorities.</li>
+                    <li>Organized a rotating AI-scribe pilot, collected provider feedback, recorded installation tutorials, and trained IT on remote setup. Feedback was mixed; the primary medical director ended the search after finding note completion slower. Separately built and rolled out an AI EMR template generator based on physician-written templates; leadership later moved me to other priorities.</li>
                 </ul>
             </div>
             <div class="experience-item">
@@ -445,7 +447,7 @@
                     <h3>Development Tools</h3>
                     <ul class="retro-list">
                         <li>Git &amp; Vercel</li>
-                        <li>Claude Code &amp; Codex</li>
+                        <li>Codex, Claude Code &amp; Hermes Agent</li>
                         <li>Docker (personal Pi-hole setup)</li>
                     </ul>
                 </div>
@@ -468,10 +470,10 @@
       </div>
     </main>
 
-    <script defer src="shared/projects-data.js"></script>
+    <script defer src="shared/projects-data.js?v=20261204"></script>
     <script defer src="shared/project-gallery.js"></script>
     <script defer src="shared/works-strip.js"></script>
-    <script defer src="shared/works-slider.js"></script>
+    <script defer src="shared/works-slider.js?v=psr-20261102"></script>
     <script defer src="shared/init.js"></script>
     <script>
         document.addEventListener('sharedComponentsReady', function() {
